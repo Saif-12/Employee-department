@@ -37,9 +37,7 @@ public class DepartmentServiceImpl implements DepartmentService {
 		Department department = departmentRespository.findById(id)
 				.orElseThrow(() -> new RuntimeException("Department with given id is not found"));
 
-		// List<EmployeeDto> employees=
-		// department.getEmp().stream().map(emp->modelMapper.map(emp,
-		// EmployeeDto.class));
+		
 
 		DepartmentDto departmentDto = modelMapper.map(department, DepartmentDto.class);
 
